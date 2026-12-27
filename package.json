@@ -1,0 +1,10 @@
+{
+  "private": true,
+  "description": "Tools used only by the yumemi_auth tests. They are not part of the Hex tarball.",
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "hash-wasm": "4.12.0",
+    "pg": "8.16.3",
+    "workerd": "1.20260915.1"
+  }
+}
