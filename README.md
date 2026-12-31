@@ -1,8 +1,5 @@
 # yumemi_auth
 
-[![Package Version](https://img.shields.io/hexpm/v/yumemi_auth)](https://hex.pm/packages/yumemi_auth)
-[![Website](https://img.shields.io/badge/website-yumemi.dev-blue)](https://yumemi.dev)
-
 An isolated Identity Provider (IdP), OAuth 2.1 authorization server and session authentication for [yumemi](https://hex.pm/packages/yumemi) apps. The IdP runs as its own Worker or Lambda with its own database schema, so an application never reads a password hash, a verification code or a signing key.
 
 This package contains:
